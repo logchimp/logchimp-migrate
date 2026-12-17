@@ -30,7 +30,8 @@
   ],
   "dependencies": {
     "@clack/prompts": "^1.8.1",
-    "@logchimp/api-ts-types": "^0.2.2"
+    "@logchimp/api-ts-types": "^0.2.2",
+    "@logchimp/sdk": "0.7.2-alpha.1"
   },
   "devDependencies": {
     "@biomejs/biome": "2.5.15",
