@@ -29,7 +29,7 @@
     "arm64"
   ],
   "dependencies": {
-    "@clack/prompts": "^1.8.1",
+    "@clack/prompts": "^1.9.1",
     "@logchimp/api-ts-types": "^0.2.2"
   },
   "devDependencies": {
